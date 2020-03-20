@@ -11,3 +11,5 @@ The spectral values from the above chart were used to predict pH by regression, 
 ![](https://www.dropbox.com/s/71zlm3swc7h0c3a/pH_Sythetic_Band_pixel_level.png?raw=1)
 
 The pH band was used to estimate pH values within each lake of the Nhecolândia region. The pH for the entire lake’s area was estimated by considering the median value of each lake from the pH band. Thus, we were able to correlate pH with landscape features, such as topography, distance to drainage system, compacity, area and perimeter. The image below, shows the estimated pH for each lake of the Nhecolândia region: 
+
+![](https://www.dropbox.com/s/4mnquoo2bk6qky5/pH_Sythetic_Band_lakes_level.png?raw=1)
